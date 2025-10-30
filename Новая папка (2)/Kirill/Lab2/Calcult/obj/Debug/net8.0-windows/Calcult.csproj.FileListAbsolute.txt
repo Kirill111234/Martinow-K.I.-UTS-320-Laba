@@ -1,0 +1,34 @@
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.exe
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.deps.json
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.runtimeconfig.json
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.dll
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.pdb
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.Form1.resources
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.csproj.GenerateResource.cache
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.AssemblyInfoInputs.cache
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.AssemblyInfo.cs
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.csproj.CoreCompileInputs.cache
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.sourcelink.json
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.dll
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\refint\Calcult.dll
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.pdb
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.genruntimeconfig.cache
+C:\Users\Слушатель\Desktop\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\ref\Calcult.dll
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.exe
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.deps.json
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.runtimeconfig.json
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.dll
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\bin\Debug\net8.0-windows\Calcult.pdb
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.Form1.resources
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.csproj.GenerateResource.cache
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.AssemblyInfoInputs.cache
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.AssemblyInfo.cs
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.csproj.CoreCompileInputs.cache
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.sourcelink.json
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.dll
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\refint\Calcult.dll
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.pdb
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\Calcult.genruntimeconfig.cache
+C:\Users\Я\Desktop\Новая папка (2)\Kirill\Lab2\Calcult\obj\Debug\net8.0-windows\ref\Calcult.dll
